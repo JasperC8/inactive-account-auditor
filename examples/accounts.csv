@@ -1,0 +1,7 @@
+user,enabled,employment,role,created,last_success,mfa
+alex,yes,former,admin,2024-06-10,2026-01-18,no
+sam,yes,current,user,2024-06-10,2026-11-30,yes
+mia,yes,current,user,2026-11-29,,unknown
+kai,yes,current,admin,2025-03-02,2026-08-15,yes
+riley,no,former,user,2025-04-23,2026-01-01,no
+noah,yes,current,user,2026-04-16,2026-11-30,no
